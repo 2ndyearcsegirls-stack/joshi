@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      text-align: center;
+    }
+
+    header {
+      background: #4285f4;
+      color: white;
+      padding: 20px;
+      font-size: 24px;
+    }
+
+    .container {
+      margin-top: 80px;
+    }
+
+    input {
+      width: 300px;
+      padding: 12px;
+      border-radius: 25px;
+      border: 1px solid #ccc;
+      outline: none;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 12px 18px;
+      border: none;
+      border-radius: 20px;
+      background: #34a853;
+      color: white;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+
+    button:hover {
+      background: #2c8c47;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: #333;
+      color: white;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    My Simple GitHub Website
+  </header>
+
+  <div class="container">
+    <h2>Search Box</h2>
+
+    <form onsubmit="handleSearch(event)">
+      <input type="text" id="search" placeholder="Type here...">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+
+  <footer>
+    © 2026 My Website
+  </footer>
+
+  <script>
+    function handleSearch(event) {
+      event.preventDefault();
+      let value = document.getElementById("search").value;
+      alert("You searched: " + value);
+    }
+  </script>
+
+</body>
+</html>
